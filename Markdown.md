@@ -17,7 +17,8 @@ Give them a try:
 ### See your changes instantly with livepreview ###
 * Do not guess 
   * if you are right
+    * do it 
   * if you are wrong
-
+    * bingo
 
 
