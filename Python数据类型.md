@@ -24,3 +24,7 @@
       a='python'
       typle(a)
       ('p','y','t','h','o','n')
+
+- str(obj)：将obj对象转换为字符串
+
+
