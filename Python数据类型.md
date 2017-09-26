@@ -4,5 +4,5 @@
 - String（字符串）
 - List（列表）
 - Dict（字典）
-- Tuple（元组）
-- Bool（布尔）
+- Tuple（元组）：如 （1,2,3,abc）
+- Bool（布尔）：如 Ture、False
