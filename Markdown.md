@@ -24,6 +24,7 @@ Give them a try:
 ### How to write code ? ###
 > Practice
 
+    print 'Practice makes perfect'
 
 
 
