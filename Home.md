@@ -1,8 +1,8 @@
 Welcome to the wenchao wiki!
 
 ***
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| Name          | age           | sex  |
+| ------------- |:-------------:| ----:|
+| Gim           | 23            | M    |
+| Lucky         | 43            |   F  |
+| Carlos        | 23            |    M |
