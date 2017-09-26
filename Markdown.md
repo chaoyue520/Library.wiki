@@ -15,6 +15,9 @@ Give them a try:
 - Lists ('ctrl+U' and 'ctrl+shift+O)'
 
 ### See your changes instantly with livepreview ###
+* Do not guess 
+  * if you are right
+  * if you are wrong
 
 
 
