@@ -13,4 +13,8 @@ Give them a try:
 - Code blocks ('ctrl+K')
 - Headings 1,2,3 ('ctrl+1','ctrl+2','ctrl+3')
 - Lists ('ctrl+U' and 'ctrl+shift+O)'
- 
+
+### See your changes instantly with livepreview ###
+
+
+
