@@ -19,5 +19,8 @@
       list(a)
       ['p','y','t','h','o','n']
 
-- str(obj)
-
+- tuple(a)：将可迭代对象转换成元组
+      
+      a='python'
+      typle(a)
+      ('p','y','t','h','o','n')
