@@ -13,5 +13,11 @@
 
 - inta(a)：把a转换成整型
 - float(a)：把a转换成浮点型
-- list(a)：
+- list(a)：将可迭代对象转换成列表
+
+      a='python'
+      list(a)
+      ['p','y','t','h','o','n']
+
+- str(obj)
 
