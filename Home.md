@@ -1,8 +1,8 @@
 Welcome to the wenchao wiki!
 
 ***
-| Skills    |  Goals          | sex  |
-| --------- |:-------------:| ----:|
+| Skills    |  Goals       
+| --------- |:-------------:| 
 | SQL       | Prof            |  M   |
 | R         | Prof             |  F   |
 | Python    | Prof             |  M   |
