@@ -27,6 +27,7 @@ Give them a try:
     print 'Practice makes perfect'
 
 > perfect
+
     print 'wow'
 
 
