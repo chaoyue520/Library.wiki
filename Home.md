@@ -1,12 +1,13 @@
 Welcome to the wenchao wiki!
 
 ***
-| Name          | age           | sex  |
-| ------------- |:-------------:| ----:|
-| Gim           | 23            |  M   |
-| Lucky         | 43            |  F   |
-| Carlos        | 23            |  M   |
+| Skills    |  Goals          | sex  |
+| --------- |:-------------:| ----:|
+| SQL       | Prof            |  M   |
+| R         | Prof             |  F   |
+| Python    | Prof             |  M   |
+| Shell     | Prof             |  M   |
+| Linux     | Prof             |  M   |
+| awk       | Prof            |  M   |
 
-
-***
-> come on
+ 
