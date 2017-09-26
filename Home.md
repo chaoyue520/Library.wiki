@@ -1,5 +1,5 @@
-
-< print 'Welcome to the wenchao wiki!'>
+---
+print 'Welcome to the wenchao wiki!'
 
 ***
 | Skills    |  Goals       
