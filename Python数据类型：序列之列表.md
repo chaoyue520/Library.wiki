@@ -45,10 +45,10 @@
 
       >>> a=[1,2,3,4]
       >>> a.append('baidu')
-      >>> print a
-      [1,2,3,4,'baidu']
+      >>> print "Updata List ：",a
+      Updata List：[1,2,3,4,'baidu']
 
-- pop():删除尾项，返回删除的元素
+- pop()：删除尾项，返回删除的元素
 
       >>> a=[1,2,3,4]
       >>> a.pop()
