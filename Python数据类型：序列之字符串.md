@@ -5,5 +5,20 @@
     string='chaoyue520'
 
 ### 细分 ###
-转义字符串
+1、转义字符串
 - \n 换行符
+- \t 制表符
+- \r 回车
+- \' 单引号字符串中的单引号
+- \" 双引号字符串中的双引号
+
+      >>> print ('aa\naa')
+      aa
+      aa
+
+      >>> print ('aa\taa')
+      aa      aa
+
+      >>> print ('aa\'2\'aa')
+      aa'2'aa
+
