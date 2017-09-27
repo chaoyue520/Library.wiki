@@ -10,9 +10,6 @@
 ### 数值函数 ###
 | 函数    |  返回值       
 | --------- |:-------- 
-| abs(x)       | 返回数值的绝对值，如abs(-10) 返回 10       
-|  R        | Prof             
-| Python    | Prof              
-| Shell     | Prof              
-| Linux     | Prof              
-| awk       | Prof             
+| abs(x)    | 返回数值的绝对值，如abs(-10) 返回 10       
+| ceil(x)   | 返回上入整数，如math.ceil(1.1) 返回 2 。注释 import math         
+          
