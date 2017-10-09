@@ -1,6 +1,4 @@
-* Header 1
-  * Header 2
-    * Header 3
+* [Home](https://github.com/chaoyue520/wenchao/wiki)
 * Header 1
   * Header 2
     * Header 3
