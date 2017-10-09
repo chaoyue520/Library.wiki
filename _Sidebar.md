@@ -24,6 +24,7 @@
   * shell
 
 * Hadoop
+  * HDFS
   * Hive
   * HBase
   * Zookeeper
