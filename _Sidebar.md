@@ -16,6 +16,7 @@
   * linux
     * awk
     * cat
+    * Vim
   * shell
 
 * Hadoop
