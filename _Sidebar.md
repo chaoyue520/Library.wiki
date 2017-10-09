@@ -9,4 +9,17 @@
 
 * MachineLearning
   * GBDT
-    * Header 3
+  * Logical regression
+  * Random Forest
+
+* MachineLearning
+  * GBDT
+  * Logical regression
+  * Random Forest
+
+* Linux&Shell language
+  * linux
+    * awk
+    * cat
+  * shell
+
