@@ -9,6 +9,11 @@
 
 * MachineLearning
   * GBDT
+    * theory
+    * parameter tuning guide
+    * python package introduction
+    * FAQ
+
   * Logical regression
   * Random Forest
 
