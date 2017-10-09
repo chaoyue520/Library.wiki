@@ -10,8 +10,8 @@
 * MachineLearning
   * GBDT
     * theory
-    * parameter tuning guide
-    * python package introduction
+    * parameter tuning
+    * package introduction
     * FAQ
 
   * Logical regression
