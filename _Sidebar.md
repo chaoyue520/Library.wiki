@@ -13,7 +13,7 @@
   * Random Forest
 
 * Linux&Shell Command
-  * linux
+  * [Linux](https://github.com/chaoyue520/wenchao/wiki/Linux-Command)
     * awk
     * cat
     * vim
