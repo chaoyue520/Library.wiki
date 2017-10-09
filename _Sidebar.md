@@ -23,3 +23,7 @@
     * cat
   * shell
 
+* Hadoop
+  * Hive
+  * HBase
+  * Zookeeper
