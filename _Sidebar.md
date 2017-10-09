@@ -12,12 +12,7 @@
   * Logical regression
   * Random Forest
 
-* MachineLearning
-  * GBDT
-  * Logical regression
-  * Random Forest
-
-* Linux&Shell language
+* Linux&Shell Command
   * linux
     * awk
     * cat
