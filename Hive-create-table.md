@@ -4,4 +4,4 @@
       >>> alter table table_old rename to table_new
 
 ### 删除表 ###
-      >>> drop table * if exists * table_name 
+      >>> drop table ***if exists*** table_name 
