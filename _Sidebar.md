@@ -22,7 +22,8 @@
     * awk
     * cat
     * vim
-  * [shell script]
+  * shell script
+    * basic commands 
 
 * Hadoop
   * HDFS
