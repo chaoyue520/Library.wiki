@@ -6,8 +6,6 @@
 
 ### hive命令的调用方式
 * 执行sql语句
-
       >>> hive -e "show tables";
 * 执行sql文件
-
       >>> hive -f xxx.sql
