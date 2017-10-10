@@ -1,0 +1,1 @@
+Before running XGboost, we must set three types of parameters: general parameters, booster parameters and task parameters.
