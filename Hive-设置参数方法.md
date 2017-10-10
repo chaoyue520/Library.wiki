@@ -48,3 +48,8 @@ Hive提供三种可以改变环境变量的方法，分别是：
 * 提高任务优先级
 
       hive> SET mapred.job.priority=HIGH;
+
+* 如果任务已经启动，如何调高优先级
+
+      hadoop  job -set-priority job_20170508140814_68340 HIGH
+
