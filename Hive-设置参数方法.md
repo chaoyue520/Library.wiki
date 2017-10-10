@@ -20,6 +20,6 @@ Hive提供三种可以改变环境变量的方法，分别是：
       mapred.job.map.capacity=100
 
 
-**相同的访问模式**
+
 
 
