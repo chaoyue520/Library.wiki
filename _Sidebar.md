@@ -28,7 +28,7 @@
   * HDFS
   * [Hive](https://github.com/chaoyue520/wenchao/wiki/Hive%E4%BB%8B%E7%BB%8D)
     * [tips](https://github.com/chaoyue520/wenchao/wiki/Hive-comments)
-    * [create table](https://github.com/chaoyue520/wenchao/wiki/Hive-create-table)
+    * [表操作](https://github.com/chaoyue520/wenchao/wiki/Hive-create-table)
     * [设置参数](https://github.com/chaoyue520/wenchao/wiki/Hive-%E8%AE%BE%E7%BD%AE%E5%8F%82%E6%95%B0%E6%96%B9%E6%B3%95)
   * HBase
   * Zookeeper
