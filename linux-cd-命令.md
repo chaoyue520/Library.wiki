@@ -34,3 +34,13 @@
       $ cd....
       $ pwd
       $ /tmp/very/long/directory/structure    --等价于 cd ../../../../
+
+### 使用cd - 命令在最近访问的两个目录之间切换
+
+      $ cd /tmp/very/long/directory/structure/that/is/too/deep
+      $ cd /tmp/subdir1/subdir2/subdir3
+      $ cd -
+      $ pwd
+      $ /tmp/very/long/directory/structure/that/is/too/deep  --通过cd - 快速返回到上次目录下
+
+
