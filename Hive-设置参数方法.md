@@ -22,6 +22,9 @@ Hive提供三种可以改变环境变量的方法，分别是：
       hive> set mapred.job.map.capacity;
       mapred.job.map.capacity=100
 
+### 特别注意
+上述三种方法的优先级依次**递增**，即参数声明覆盖命令行参数，命令行参数覆盖配置文件设定
+
 
 ### 利用**SET**关键字设置环境变量
 
@@ -52,4 +55,5 @@ Hive提供三种可以改变环境变量的方法，分别是：
 * 如果任务已经启动，如何调高优先级
 
       hadoop  job -set-priority job_20170508140814_68340 HIGH
+
 
