@@ -20,6 +20,8 @@ Hive提供三种可以改变环境变量的方法，分别是：
       mapred.job.map.capacity=100
 
 
+### 利用**SET**关键字设置环境变量
+      hive> SET hive.cli.print.header=true; // 打印列名，true应该小些
 
 
 
