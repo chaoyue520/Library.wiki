@@ -20,7 +20,7 @@
 * Programming language
   * [Linux Command](https://github.com/chaoyue520/wenchao/wiki/Linux-Command)
     * [cd](https://github.com/chaoyue520/wenchao/wiki/linux-cd-%E5%91%BD%E4%BB%A4)
-    * vim
+    * [grep](https://github.com/chaoyue520/wenchao/wiki/Linux-grep)
   * shell script
     * awk
     * sed 
