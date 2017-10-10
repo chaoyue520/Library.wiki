@@ -40,3 +40,6 @@
 ### hive查看本地文件：
       >>> !ls /home/fsg/jiwenchao：通过hive交互窗口直接查看inpath路径文件列表
 
+### hive查看本地文件：
+
+      
