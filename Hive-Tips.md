@@ -21,11 +21,16 @@
       >>> show table '.*s'     按照正则表达式显示表
       >>> show partitions table_name
 
+### 函数描述
 
+      >>> desc function year：描述函数year
+      >>> desc function extended year：详细描述函数year
 
+### 表描述：
 
-
-
+      >>> desc table_name：描述表table_name
+      >>> desc extended table_name：详细描述表table_name，如存储位置等
+      >>> desc formatted table_name：功能如上，可读性更强
 
 
 
