@@ -11,7 +11,7 @@
   * XGBoost
     * home
     * parameters
-    * Using xgb in python
+    * using xgb in python
     * FAQ
 
   * Logical regression
