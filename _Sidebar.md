@@ -23,6 +23,8 @@
     * [cd](https://github.com/chaoyue520/wenchao/wiki/linux-cd)
     * [grep](https://github.com/chaoyue520/wenchao/wiki/Linux-grep)
     * cat
+    * find
+    * cut
 
   * shell script
     * awk
