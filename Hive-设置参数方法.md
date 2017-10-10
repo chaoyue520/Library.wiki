@@ -14,7 +14,7 @@ Hive提供三种可以改变环境变量的方法，分别是：
       hive> set mapreduce.job.queuename=queue1
       hive> set mapred.job.map.capacity = 500;
 
-方法3也能达到方法2的效果，区别就是这种配置对本次会话有效，下次启动需要重新配置；在HQL中使用**SET**关键字还可以查看配置的值，如下
+方法3也能达到方法2的效果，区别就是这种配置对本次会话有效，下次启动需要重新配置；在HQL中使用 **SET** 关键字还可以查看配置的值，如下
 
       hive> set mapred.job.map.capacity;
       mapred.job.map.capacity=100
