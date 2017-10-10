@@ -7,7 +7,7 @@
           ROW FORMAT DELIMITED FIELDS TERMINATED BY '\t'   --列分隔
           STORED as TEXTFILE                               --文本型数据
 
-### 重命名 ###
+### 重命名表名 ###
       >>> alter table table_old rename to table_new
 
 ### 删除表 ###
