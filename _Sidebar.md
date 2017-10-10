@@ -27,5 +27,6 @@
 * Hadoop
   * HDFS
   * Hive
+    * [comments](https://github.com/chaoyue520/wenchao/wiki/Hive-comments)
   * HBase
   * Zookeeper
