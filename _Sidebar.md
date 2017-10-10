@@ -19,11 +19,11 @@
 
 * Programming language
   * [Linux Command](https://github.com/chaoyue520/wenchao/wiki/Linux-Command)
-    * awk
     * cat
     * vim
   * shell script
-    * basic commands 
+    * awk
+    * sed 
 
 * Hadoop
   * HDFS
