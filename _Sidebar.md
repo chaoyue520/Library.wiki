@@ -9,7 +9,7 @@
 
 * MachineLearning
   * XGBoost
-    * home
+    * [home](https://github.com/chaoyue520/wenchao/wiki/XGBoost-introduction)
     * parameters
     * using xgb in python
     * FAQ
