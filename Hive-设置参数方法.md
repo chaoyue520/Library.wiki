@@ -22,6 +22,11 @@ Hive提供三种可以改变环境变量的方法，分别是：
 
 ### 利用**SET**关键字设置环境变量
       hive> SET hive.cli.print.header=true; // 打印列名，true应该小些
-
+      hive> SET hive.cli.print.row.to.vertical=true; // 开启行转列功能, 前提必须开启打印列名功能，true应该小些
+      hive> SET hive.cli.print.row.to.vertical.num=1; // 设置每行显示的列数
+      hive> SET hive.map.aggr=true;   --设置这个属性为 true 来提高聚合的性能
+      hive> SET hive.exec.mode.local.auto=true;--本地执行大批量小作业，尽量采用本地执行模式
+      hive> SET hive.map.aggr=true; -- 设置为true可以提高hive的聚合性能
+      hive> SET hive.exec.mode.local.auto=true; --尝试使用本地模式操作，适合数据量小的情况
 
 
