@@ -6,8 +6,29 @@
 
 ### hive命令的调用方式
 * 执行sql语句
+
       >>> hive -e "show tables";
+
 * 执行sql文件
 
       >>> hive -f xxx.sql
-### hive命令的调用方式
+
+### 展示明细：
+
+      >>> show tables;
+      >>> show databases;
+      >>> show functions;
+      >>> show table '.*s'     按照正则表达式显示表
+      >>> show partitions table_name
+
+
+
+
+
+
+
+
+
+
+
+
