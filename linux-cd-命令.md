@@ -1,12 +1,12 @@
 ### 使用cd和alias命令快速返回上级目录
 
-* 使用 ../../../../返回四级目录，如
+* 使用 cd ../../../../返回四级目录，如
 
       $ /tmp/very/long/directory/structure/that/is/too/deep
       $ cd ../../../../
       $ /tmp/very/long/directory/structure
 
-* 替代 cd ../../../../方法返回四级目录
+* 替代方法1：
 
       $ alias ..4= "cd ../../../../"   --退回4级目录
       $ alias ..1 = "cd .."            --退回上一级目录
@@ -20,3 +20,17 @@
       $ pwd
       $ /tmp/very/long/directory/structure    --等价于 cd ../../../../
 
+* 替代方法2：
+
+      $ alias cd..= "cd .."             --退回上一级
+      $ alias cd... = "cd ../.."        --退回2级目录 ，注意 cd... 中间没有空格 
+      $ alias cd....= "cd ../../.."     --退回3级目录
+      $ alias cd.....="cd ../../../.."  --退回4级目录
+
+* 举个栗子
+
+      $ cd /tmp/very/long/directory/structure/that/is/too/deep
+      $ alias cd....= "cd ../../.."    --注意cd和....之间没有空格
+      $ cd....
+      $ pwd
+      $ /tmp/very/long/directory/structure    --等价于 cd ../../../../
