@@ -43,4 +43,11 @@
       $ pwd
       $ /tmp/very/long/directory/structure/that/is/too/deep  --通过cd - 快速返回到上次目录下
 
+### 使用shopt -s cdspell 自动纠正cd命令的目录名输入错误
+
+      $ cd home/fsg/traiin   --故意输错目录名，无法进入
+      bash: cd: traiin: 没有那个文件或目录
+      $ shopt -s cdspell
+      $ cd home/fsg/traiin   --通过上一步的设置，虽然目录名输错了，但是还是进入到了制定目录
+      train      --提示已经做了修正，并进入到指定的目录中
 
