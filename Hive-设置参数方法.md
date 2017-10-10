@@ -11,7 +11,7 @@ Hive提供三种可以改变环境变量的方法，分别是：
 
       $ hive --hiveconf mapreduce.job.queuename=queue1
 
-###方法3：
+### 方法3：
 在已经进入到cli时进行参数声明，可以在sql中使用set关键字设定参数，如：
 
       hive> set mapreduce.job.queuename=queue1
