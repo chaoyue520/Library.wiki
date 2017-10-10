@@ -17,12 +17,12 @@
   * Logical regression
   * Random Forest
 
-* Linux&Shell Command
-  * [Linux](https://github.com/chaoyue520/wenchao/wiki/Linux-Command)
+* Programming language
+  * [Linux Command](https://github.com/chaoyue520/wenchao/wiki/Linux-Command)
     * awk
     * cat
     * vim
-  * shell
+  * [shell script]
 
 * Hadoop
   * HDFS
