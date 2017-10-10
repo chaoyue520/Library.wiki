@@ -1,0 +1,1 @@
+For latest documentation, please refer to [http://xgboost.readthedocs.org/en/latest/index.html](http://xgboost.readthedocs.org/en/latest/index.html)
