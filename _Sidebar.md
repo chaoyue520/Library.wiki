@@ -19,7 +19,7 @@
 
 * Programming language
   * [Linux Command](https://github.com/chaoyue520/wenchao/wiki/Linux-Command)
-    * cat
+    * [cd](https://github.com/chaoyue520/wenchao/wiki/linux-cd-%E5%91%BD%E4%BB%A4)
     * vim
   * shell script
     * awk
