@@ -1,7 +1,11 @@
 ### 创建表 ###
 
-      >>> create table if not exists table_name (col_1 string,col_2 string) 
-          ROW FORMAT DELIMITED FIELDS TERMINATED BY '\t' 
+      >>> create table if not exists table_name 
+          (col_1 string
+          ,col_2 string 
+          ,col_3 string) 
+          ROW FORMAT DELIMITED FIELDS TERMINATED BY '\t'   --列分隔
+          STORED as TEXTFILE
 ### 重命名 ###
       >>> alter table table_old rename to table_new
 
