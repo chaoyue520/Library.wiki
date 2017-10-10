@@ -2,10 +2,10 @@
 
       hive> create table if not exists table_name 
             (col_1 string
-           ,col_2 string 
-           ,col_3 string) 
-           ROW FORMAT DELIMITED FIELDS TERMINATED BY '\t'   --列分隔
-           STORED as TEXTFILE                               --文本型数据
+            ,col_2 string 
+            ,col_3 string) 
+            ROW FORMAT DELIMITED FIELDS TERMINATED BY '\t'   --列分隔
+            STORED as TEXTFILE                               --文本型数据
 
 ### 重命名表名 ###
       hive> alter table table_old rename to table_new
