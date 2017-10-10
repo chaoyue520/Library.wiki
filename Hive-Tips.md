@@ -32,8 +32,11 @@
       >>> desc extended table_name：详细描述表table_name，如存储位置等
       >>> desc formatted table_name：功能如上，可读性更强
 
+### 正则匹配：
 
+      >>> show databases like 'h.*'：列举所有有h开头的库
+      >>> show tables 'test.*'
 
-
-
+### hive查看本地文件：
+      >>> !ls /home/fsg/jiwenchao：通过hive交互窗口直接查看inpath路径文件列表
 
