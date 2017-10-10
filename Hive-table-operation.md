@@ -7,13 +7,20 @@
             ROW FORMAT DELIMITED FIELDS TERMINATED BY '\t'   --列分隔
             STORED as TEXTFILE                               --文本型数据
 
+### 修改表： ###
+
+### 删除表 ###
+
+
+
+
 ### 重命名表名 ###
       hive> alter table table_old rename to table_new
 
 ### 删除表 ###
       hive> drop table if exists table_name
 
-### 重命名列名 ###
+### 其他操作：重命名列名 ###
       hive> alter table table_name CHANGE col_old_name col_new_name column_type;
 
 ### 复制表，拷贝一张已经存在的表的模式，而无需拷贝数据
