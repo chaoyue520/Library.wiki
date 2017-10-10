@@ -6,5 +6,5 @@
 ### 删除表 ###
       >>> drop table **if exists** table_name
 
-**相同的访问模式**
+
 **if exists**
