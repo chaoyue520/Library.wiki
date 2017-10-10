@@ -13,4 +13,6 @@
 ### 删除表 ###
       >>> drop table if exists table_name
 
+### 重命名列名 ###
+      >>> alter table table_name CHANGE col_old_name col_new_name column_type;
 
