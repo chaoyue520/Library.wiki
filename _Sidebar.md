@@ -8,10 +8,10 @@
 
 
 * MachineLearning
-  * GBDT
-    * theory
-    * parameter tuning
-    * package introduction
+  * XGBoost
+    * home
+    * parameters
+    * Using xgb in python
     * FAQ
 
   * Logical regression
