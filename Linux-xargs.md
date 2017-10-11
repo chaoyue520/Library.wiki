@@ -6,7 +6,7 @@ Linux `xargs` 可以去一个命令的输出作为另一个命令的参数
 
       $ find /home/fsg/jiwenchao -name "*.txt" | xargs ls -l
 
-* 多行输入单行输出
+* 多行输入单行输出[v1_test.txt](https://github.com/chaoyue520/wenchao/wiki/Linux-grep)
 
-      $ cat [v1_test.txt](https://github.com/chaoyue520/wenchao/wiki/Linux-grep) | xargs    
+      $ cat v1_test.txt | xargs    
       name ; sex ; age Aim ; F ; 10 Ane ; M ; 28 Bob ; F ; 29 Jone ; F ;36 Poly ; M ; 32 Jim ; F ; 32
