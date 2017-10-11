@@ -19,7 +19,6 @@ Bob     | F     |  29
 Jone     | F     |  36      
 Pole     | M     |  32         
 Jim     | F     |  32  
-***
 
 * 显示匹配行
 
@@ -59,6 +58,8 @@ Jim     | F     |  32
       $ grep -c A v1_test.txt v2_test.txt     ---v1和v2是同样的内容
       v1_test.txt：2
       v2_test.txt：2
+
+***
 
 ### 正则匹配 
 
