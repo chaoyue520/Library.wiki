@@ -11,6 +11,8 @@ Linux `find` 命令用来在指定目录(路径)下查找文件，可进行多�
       -mtime:查找在指定时间被修改过的文件或目录，单位以24小时计算
       -mmin:同上，单位以分钟计算
       -type:根据文件类型进行搜索;类型参数，f表示普通文件，d表示目录
+      -atime:查找在指定时间曾被访问过的文件或目录；单位以天计
+      -amin：同上，单位以分钟计
 
 
 ### 举个栗子
@@ -27,6 +29,23 @@ Linux `find` 命令用来在指定目录(路径)下查找文件，可进行多�
 
       $ find /home/fsg/jiwenchao -type f -size +1000M
 
-* 
+* 列出最近修改的文件
     
       $ find /home/fsg/jiwenchao -mtime +2    --指最近2天内被修改过的文件
+
+* 向下最大深度限制为3
+    
+      $ find /home/fsg/jiwenchao -type f -maxdepth 3     
+
+Linux文件系统每个文件都有三个时间戳
+
+** 访问时间
+
+
+* 搜索最近7天方访问过的文件
+
+      $ fing /home/fsg/jiwenchao -type f -atime -7     
+
+* 搜索恰好在7天前访问过的文件
+
+      $ fing /home/fsg/jiwenchao -type f -atime 7 
