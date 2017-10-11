@@ -16,3 +16,18 @@ Jim     | F     |  32
       $ grep A v1_test.txt    ---筛选包含A的所有行
       Aim      F       10      
       Ane      M       28  
+
+* 查找所有可以匹配关键字的内容
+
+      $ grep -v 3 v1_test.txt    ---显示所有在v1_test.txt不包含3的行
+      Aim      F       10      
+      Ane      M       28  
+      Bob      F       29 
+
+* 查找所有可以匹配关键字的内容
+
+      $ grep -c A v1_test.txt    ---在v1_test.txt中包含A的行数
+      2
+>
+      $ grep -cv A v1_test.txt    ---在v1_test.txt中不包含A的行数
+      5
