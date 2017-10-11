@@ -24,7 +24,7 @@
     * [grep](https://github.com/chaoyue520/wenchao/wiki/Linux-grep)
     * [cut](https://github.com/chaoyue520/wenchao/wiki/Linux-cut)
     * [find](https://github.com/chaoyue520/wenchao/wiki/Linux-find)
-    * [xargs]
+    * [xargs](https://github.com/chaoyue520/wenchao/wiki/Linux-xargs)
 
   * shell script
     * awk
