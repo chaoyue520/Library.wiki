@@ -82,4 +82,4 @@ Linux文件系统每个文件都有三个时间戳
 * 查找当前目录下所有以.txt结尾的文件，并删除
 
       $ find /home/fsg/jiwenchao -name "*.txt" -exec rm {} \;
-      $ find /home/fsg/jiwenchao -name "*.txt" -exec rm {} \;  --同上，区别是 -ok 会给出提示，是否执行相应操作 
+      $ find /home/fsg/jiwenchao -name "*.txt" -ok rm {} \;  --同上，区别是 -ok 会给出提示，是否执行相应操作 
