@@ -37,6 +37,8 @@ Linux `find` 命令用来在指定目录(路径)下查找文件，可进行多�
     
       $ find /home/fsg/jiwenchao -type f -maxdepth 3     
 
+***
+
 Linux文件系统每个文件都有三个时间戳
 
 * **访问时间**(-atime/天,-amin/分钟)：用户最近一次访问的时间
@@ -55,4 +57,16 @@ Linux文件系统每个文件都有三个时间戳
 
       $ fing /home/fsg/jiwenchao -type f -amin 10 
 
+***
+文件大小单元：
+* b--512字节
+* c--字节
+* w--2字节
+* k--千字节
+* M--兆字节
+* G--千兆字节
+
+* 搜索大于10KB的文件
+
+      $ find /home/fsg/jiwenchao -type f -size +10k
 
