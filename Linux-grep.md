@@ -14,11 +14,13 @@ Jim     | F     |  32
 ***
 
 * 显示匹配行
+
       $ grep A v1_test.txt    ---筛选包含A的所有行
       Aim      F       10      
       Ane      M       28  
 
 * 显示匹配行及行号
+
       $ grep -n A v1_test.txt    ---筛选包含A的所有行
       2：Aim      F       10      
       3：Ane      M       28  
