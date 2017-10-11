@@ -23,7 +23,7 @@
     * [cd](https://github.com/chaoyue520/wenchao/wiki/linux-cd)
     * [grep](https://github.com/chaoyue520/wenchao/wiki/Linux-grep)
     * [cut](https://github.com/chaoyue520/wenchao/wiki/Linux-cut)
-    * find
+    * [find](https://github.com/chaoyue520/wenchao/wiki/Linux-find)
     * cat
 
   * shell script
