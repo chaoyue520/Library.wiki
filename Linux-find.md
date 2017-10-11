@@ -45,15 +45,15 @@ Linux文件系统每个文件都有三个时间戳
 * **修改时间**(-mtime/天,-mmin/分钟)：文件最后一次修改时间
 * **变化时间**(-ctime/天,-cmin/分钟)：文件数据元（例如权限）最后一次修改时间
 
-* 搜索最近7天方访问过的文件
+搜索最近7天方访问过的文件
 
       $ fing /home/fsg/jiwenchao -type f -atime -7     
 
-* 搜索恰好在7天前访问过的文件
+搜索恰好在7天前访问过的文件
 
       $ fing /home/fsg/jiwenchao -type f -atime 7 
 
-* 搜索访问时间超过10分钟的文件
+搜索访问时间超过10分钟的文件
 
       $ fing /home/fsg/jiwenchao -type f -amin 10 
 
@@ -66,7 +66,7 @@ Linux文件系统每个文件都有三个时间戳
 * M--兆字节
 * G--千兆字节
 
-* 搜索大于10KB的文件
+搜索大于10KB的文件
 
       $ find /home/fsg/jiwenchao -type f -size +10k
 
