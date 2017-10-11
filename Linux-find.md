@@ -13,6 +13,7 @@ Linux `find` 命令用来在指定目录(路径)下查找文件，可进行多�
       -type:根据文件类型进行搜索;类型参数，f表示普通文件，d表示目录
       -atime:查找在指定时间曾被访问过的文件或目录；单位以天计
       -amin：同上，单位以分钟计
+      -exec(执行指令)：假定find指令的回传值为True，就执行该指令
 
 
 ### 举个栗子
@@ -55,7 +56,7 @@ Linux文件系统每个文件都有三个时间戳
 
 搜索访问时间超过10分钟的文件
 
-      $ fing /home/fsg/jiwenchao -type f -amin 10 
+      $ fing /home/fsg/jiwenchao -type f -amin +10 
 
 ***
 文件大小单元：
@@ -70,3 +71,14 @@ Linux文件系统每个文件都有三个时间戳
 
       $ find /home/fsg/jiwenchao -type f -size +10k
 
+列举所有长度为0的文件
+
+      $ find /home/fsg/jiwenchao -empty
+
+***
+借助 `-exec` 选项与其他命令结合使用
+
+* 查找当前目录下所有以.txt结尾的文件，并删除
+
+      $ find /home/fsg/jiwenchao -name "*.txt" -exec rm {} \;
+      $ find /home/fsg/jiwenchao -name "*.txt" -exec rm {} \;  --同上，区别是 -ok 会给出提示，是否执行相应操作 
