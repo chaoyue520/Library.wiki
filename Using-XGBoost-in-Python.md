@@ -76,5 +76,5 @@ This document gives a basic walkthrough of xgboost python package.
 ## 4. Tunning the Model
 Training a model requires a parameter list and data set. After training ,the model can be saved
 
-      bst = xgb.train(param,dtrain,num_boost_round = num_rounds , evals = evallist)
+      bst = xgb.train(param,dtrain,num_boost_round = num_rounds , evals = evallist , early_stopping_rounds=100)
       bst.save_model('/home/fsg/jiwenchao/ac_class/data01_ac_class_fraud.model')
