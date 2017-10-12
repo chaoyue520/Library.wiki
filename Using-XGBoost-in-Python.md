@@ -1,7 +1,7 @@
 This document gives a basic walkthrough of xgboost python package. 
 ***
 
-## 1. Relying Packages
+## 一. Relying Packages
 
       import pandas as pd
       import numpy as np
@@ -9,7 +9,7 @@ This document gives a basic walkthrough of xgboost python package.
 
 ***
 
-## 2. Data Interface
+## 二. Data Interface
 
       na_values=['','NULL','NA','null','na','Na','-9999','-1','Infinity','NaN']
 
@@ -44,7 +44,7 @@ This document gives a basic walkthrough of xgboost python package.
       doot = xgb.DMatrix(oot_data, label = oot_label)
 
 ***
-## 3. Setting Parameters
+## 三. Setting Parameters
 
 ### 3.1 Specify validations set to watch performance
 
@@ -73,8 +73,15 @@ This document gives a basic walkthrough of xgboost python package.
       num_rounds=950
 
 ***
-## 4. Tunning the Model
+## 四. Tunning the Model
 Training a model requires a parameter list and data set. After training ,the model can be saved
 
       bst = xgb.train(param,dtrain,num_boost_round = num_rounds , evals = evallist , early_stopping_rounds=100)
       bst.save_model('/home/fsg/jiwenchao/ac_class/data01_ac_class_fraud.model')
+
+
+## 五. Prediction
+A model that has been trained can perform predictions on data set. And if early stopping is enabled during training, you can get predictions from the best iteration with `bst.best_ntree_limit`
+
+      pred_df = data_set[['sessionid','passid','risk_tag_union']]
+      pred_df['score'] = bst.predict(data_prob_value , ntree_limit=bst.best_ntree_limit)
