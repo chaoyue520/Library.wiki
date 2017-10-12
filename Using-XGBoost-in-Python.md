@@ -8,13 +8,13 @@ This document gives a basic walkthrough of xgboost python package.
 
 ***
 
-# Data Interface
+### ###  Data Interface
 
       na_values=['','NULL','NA','null','na','Na','-9999','-1','Infinity','NaN']
 
       data_set = pd.read_table('/home/fsg/jiwenchao/ac_class/data/data_set_0705.txt',sep = '\t',na_values = na_values)
 
-# split train valid oot dataset 
+### ###  split train valid oot dataset 
 
       train_set = data_set[(data_set.data_set_tag == 1)]
       valid_set = data_set[(data_set.data_set_tag == 2)]
