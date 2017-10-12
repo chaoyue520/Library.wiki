@@ -13,7 +13,7 @@ This document gives a basic walkthrough of xgboost python package.
 
       na_values=['','NULL','NA','null','na','Na','-9999','-1','Infinity','NaN']
 
-      data_set = pd.read_table('/home/fsg/jiwenchao/ac_class/data/data_set_0705.txt',sep = '\t',na_values = na_values)
+      data_set = pd.read_table('/home/fsg/jiwenchao/data_set_0705.txt',sep = '\t',na_values = na_values)
 
 ### 2.1 split train valid oot dataset 
 
