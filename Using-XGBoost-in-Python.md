@@ -50,9 +50,7 @@ This document gives a basic walkthrough of xgboost python package.
 
       evallist = [(dtrain, 'train'), (dvalid, 'valid'), (doot, 'oot')]
 
-### 3.2 Specify validations set to watch performance
-
-# parameters
+### 3.2 parameters
 
       param = { 'objective': 'binary:logistic',    #定义学习任务及相应的学习目标
                 'eval_metric': 'auc',      #校验数据所需要的评价指标
