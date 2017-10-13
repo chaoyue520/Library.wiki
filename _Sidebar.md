@@ -8,7 +8,7 @@
 
 
 * MachineLearning
-  * XGBoost
+  * [XGBoost](https://github.com/chaoyue520/XGBoost)
     * [home](https://github.com/chaoyue520/wenchao/wiki/XGBoost-introduction)
     * [parameters](https://github.com/chaoyue520/wenchao/wiki/XGBoost-Paramenters-Tunning/_edit)
     * [using xgb in python](https://github.com/chaoyue520/wenchao/wiki/Using-XGBoost-in-Python)
