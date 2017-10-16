@@ -26,6 +26,7 @@
     * [find](https://github.com/chaoyue520/wenchao/wiki/Linux-find)
     * [xargs](https://github.com/chaoyue520/wenchao/wiki/Linux-xargs)
     * [tr](https://github.com/chaoyue520/wenchao/wiki/Linux-tr)
+    * [vim](https://github.com/chaoyue520/Library/wiki/Linux-vim)
 
   * shell script
     * awk
