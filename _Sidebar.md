@@ -32,6 +32,9 @@
     * awk
     * sed 
 
+  * [git](http://www.runoob.com/git/git-basic-operations.html)
+
+
 * Hadoop
   * HDFS
   * [Hive](https://github.com/chaoyue520/wenchao/wiki/Hive%E4%BB%8B%E7%BB%8D)
