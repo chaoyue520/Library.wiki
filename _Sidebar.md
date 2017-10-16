@@ -33,8 +33,8 @@
     * sed 
 
   * [git](http://www.runoob.com/git/git-basic-operations.html)
-    *[git docs](https://git-scm.com/docs)
-    *[git command](http://www.runoob.com/manual/github-git-cheat-sheet.pdf)
+    * [git docs](https://git-scm.com/docs)
+    * [git command](http://www.runoob.com/manual/github-git-cheat-sheet.pdf)
 
 
 * Hadoop
