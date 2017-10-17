@@ -27,6 +27,10 @@
     * [xargs](https://github.com/chaoyue520/wenchao/wiki/Linux-xargs)
     * [tr](https://github.com/chaoyue520/wenchao/wiki/Linux-tr)
     * [vim](https://github.com/chaoyue520/Library/wiki/Linux-vim)
+      * 删除
+      * 复制粘贴
+      * 替换
+      * [设置环境变量](https://github.com/chaoyue520/Library/wiki/Linux-vim-%E7%8E%AF%E5%A2%83%E5%8F%98%E9%87%8F)
 
   * shell script
     * awk
