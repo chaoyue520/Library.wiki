@@ -27,7 +27,6 @@
     * [xargs](https://github.com/chaoyue520/wenchao/wiki/Linux-xargs)
     * [tr](https://github.com/chaoyue520/wenchao/wiki/Linux-tr)
     * [vim](https://github.com/chaoyue520/Library/wiki/Linux-vim)
-      * 环境变量
 
   * shell script
     * awk
