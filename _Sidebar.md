@@ -28,7 +28,7 @@
     * [tr](https://github.com/chaoyue520/wenchao/wiki/Linux-tr)
     * [vim](https://github.com/chaoyue520/Library/wiki/Linux-vim)
       * [删除](https://github.com/chaoyue520/Library/wiki/Linux-vim-%E5%88%A0%E9%99%A4)
-      * 复制粘贴
+      * [复制粘贴撤销](https://github.com/chaoyue520/Library/wiki/Linux-vim-%E5%A4%8D%E5%88%B6%E7%B2%98%E8%B4%B4%E6%92%A4%E9%94%80)
       * [查找替换](https://github.com/chaoyue520/Library/wiki/Linux-vim-%E6%9F%A5%E6%89%BE%E6%9B%BF%E6%8D%A2)
       * [设置环境变量](https://github.com/chaoyue520/Library/wiki/Linux-vim-%E7%8E%AF%E5%A2%83%E5%8F%98%E9%87%8F)
 
