@@ -12,7 +12,7 @@
     * [home](https://github.com/chaoyue520/wenchao/wiki/XGBoost-introduction)
     * [parameters](https://github.com/chaoyue520/wenchao/wiki/XGBoost-Paramenters-Tunning/_edit)
     * [using xgb in python](https://github.com/chaoyue520/wenchao/wiki/Using-XGBoost-in-Python)
-    * FAQ
+    * [FAQ](https://github.com/chaoyue520/XGBoost/issues)
 
   * Logical regression
   * Random Forest
@@ -27,6 +27,7 @@
     * [xargs](https://github.com/chaoyue520/wenchao/wiki/Linux-xargs)
     * [tr](https://github.com/chaoyue520/wenchao/wiki/Linux-tr)
     * [vim](https://github.com/chaoyue520/Library/wiki/Linux-vim)
+      * 环境变量
 
   * shell script
     * awk
