@@ -56,4 +56,6 @@ Hive提供三种可以改变环境变量的方法，分别是：
 
       hadoop  job -set-priority job_20170508140814_68340 HIGH
 
+* 打印表头
 
+      hive> set hive.cli.print.header=true;
