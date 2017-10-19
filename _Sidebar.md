@@ -40,9 +40,9 @@
     * awk
     * sed 
 
-  * [git](http://www.runoob.com/git/git-basic-operations.html)
-    * [git docs](https://git-scm.com/docs)
-    * [git command](http://www.runoob.com/manual/github-git-cheat-sheet.pdf)
+  * [git](https://github.com/chaoyue520/Library/wiki/Git-introduction)
+    * [git 常用命令](https://github.com/chaoyue520/Library/wiki/Git-%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4)
+
 
 
 * Hadoop
