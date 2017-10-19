@@ -37,7 +37,7 @@
       * [查找替换](https://github.com/chaoyue520/Library/wiki/Linux-vim-%E6%9F%A5%E6%89%BE%E6%9B%BF%E6%8D%A2)
       * [设置环境变量](https://github.com/chaoyue520/Library/wiki/Linux-vim-%E7%8E%AF%E5%A2%83%E5%8F%98%E9%87%8F)
 
-  * shell script
+  * [shell script](https://github.com/chaoyue520/Library/wiki/Shell-introduction)
     * awk
     * sed 
     * [echo](https://github.com/chaoyue520/Library/wiki/Shell-echo)
