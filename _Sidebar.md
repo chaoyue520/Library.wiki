@@ -40,6 +40,7 @@
   * shell script
     * awk
     * sed 
+    * [echo](https://github.com/chaoyue520/Library/wiki/Shell-echo)
 
   * [git](https://github.com/chaoyue520/Library/wiki/Git-introduction)
     * [常用命令](https://github.com/chaoyue520/Library/wiki/Git-%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4)
