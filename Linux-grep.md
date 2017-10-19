@@ -59,6 +59,10 @@ Jim     | F     |  32
       v1_test.txt：2
       v2_test.txt：2
 
+* 显示自动运行的进程
+
+      ps -aux | grep 'auto' 
+
 ***
 
 ### 正则匹配 
