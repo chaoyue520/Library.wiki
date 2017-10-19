@@ -7,6 +7,7 @@
       * [list](https://github.com/chaoyue520/wenchao/wiki/Python%E6%95%B0%E6%8D%AE%E7%B1%BB%E5%9E%8B%EF%BC%9A%E5%BA%8F%E5%88%97%E4%B9%8B%E5%88%97%E8%A1%A8)
     
   * for 
+    * [continue和break](https://github.com/chaoyue520/Library/wiki/Python-for%E5%BE%AA%E7%8E%AF)
 
 * MachineLearning
   * [XGBoost](https://github.com/chaoyue520/XGBoost)
