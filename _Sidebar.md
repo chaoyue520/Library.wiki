@@ -29,6 +29,7 @@
     * [xargs](https://github.com/chaoyue520/wenchao/wiki/Linux-xargs)
     * [tr](https://github.com/chaoyue520/wenchao/wiki/Linux-tr)
     * [sed](https://github.com/chaoyue520/Library/wiki/Linux-sed)
+    * [alias](https://github.com/chaoyue520/Library/wiki/Linux-alias)
     * [vim](https://github.com/chaoyue520/Library/wiki/Linux-vim)
       * [motion](https://github.com/chaoyue520/Library/wiki/Linux-vim-motion)
       * [删除](https://github.com/chaoyue520/Library/wiki/Linux-vim-%E5%88%A0%E9%99%A4)
