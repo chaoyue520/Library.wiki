@@ -38,6 +38,7 @@
       * [设置环境变量](https://github.com/chaoyue520/Library/wiki/Linux-vim-%E7%8E%AF%E5%A2%83%E5%8F%98%E9%87%8F)
 
   * [shell script](https://github.com/chaoyue520/Library/wiki/Shell-introduction)
+    * [流程控制](https://github.com/chaoyue520/Library/wiki/Shell-%E6%B5%81%E7%A8%8B%E6%8E%A7%E5%88%B6)
     * [awk](https://github.com/chaoyue520/Library/wiki/Shell-awk)
     * [sed](https://github.com/chaoyue520/Library/wiki/Linux-sed)
     * [echo](https://github.com/chaoyue520/Library/wiki/Shell-echo)
