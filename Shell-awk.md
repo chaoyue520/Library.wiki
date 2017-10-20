@@ -81,7 +81,7 @@ Shell `awk` 是一个数字处理工具，相比于 `sed` 常常作用于一整�
 
 * 整体去重
 
-      cat xxx.txt | awk '!a[$0]++'   等价于    cat xxx.txt | sort -u
+      cat xxx.txt | awk '!a[$0]++'   等价于    cat xxx.txt | sort -u    等价于   cat xxx.txt | uniq
 
       注释：对于初始化的数组变量，在进行数值计算时，会赋值为0，即a[$0]=0，所以!a[$0]=!0=1，++ 表示先取值，后加1。
            当记录第一次出现时，a[$0]=0，取反就是1，表示if(1) 则输出该记录；
