@@ -1,10 +1,84 @@
-### Install
+### [Install](https://git-scm.com/)
 
-* Windows：下载并安装 git bash 软件包，实现命令行操作
+* Windows：下载并安装 git bash 软件包，实现命令行操作。git --version
 * Mac：自带 terminal 终端
 
-### Head_First_Git
+>  Q : Git安装完之后，并不会对电脑里的文件夹进行版本控制，那么怎么才能实现Git对某个文件夹进行版本控制呢？
 
-* [基础_1](http://www.runoob.com/git/git-basic-operations.html)
-* [基础_2](https://git-scm.com/docs)
-* [基础_3](http://www.runoob.com/manual/github-git-cheat-sheet.pdf)
+### Git 入门
+
+* git init
+  * 初始化git仓库
+  * 出现 .git/ 文件
+  * Tip : 目的是初始化一个空的Git仓库，Git对这个进行版本控制的信息就储存在.git/的隐藏文件夹中，即说明项目文件夹已是一个Git仓库，只是这个仓库还是空的，都没有被追踪
+
+> Q : 怎么知道文件是否被追踪呢？
+
+* git status : 查看项目文件状态
+
+> Q : 文件都有哪些状态呢？
+
+### Git 文件状态和层级结构
+
+* Git中文件的4种状态
+
+  * untracked：未被追踪
+  * committed: 已提交的
+  * modified: 表示工作区修改了某个文件还没有添加到缓存区
+  * staged: 表示工作区修改的文件添加到了缓存区还没有提交到版本库
+
+* Git的3层结构
+  
+  * working directory：工作区
+    * git add : 通过 git add 命令将本地文件添加到暂存区
+    * git status：判断工作区是否还有文件未被提交
+  * staging index：暂存区 
+    * git commit -m 命令将暂存区文件一次性添加到版本库
+    * git log：查看每次提交的明细
+  * repository：版本库 
+    * git remote add origin _URL_
+    * git push -u origin master
+
+### Git 文件提交
+
+
+* git add 
+  * git add filename：将文件添加到暂存区
+  * git add . ：将工作目录下所有文件批量添加到暂存区
+
+* git commit
+  * git commit -m : 将暂存区的文件提交到版本库
+  * git commit -am : 跳过git add添加到暂存区命令，直接将工作区所有已跟踪的文件提交到版本库
+
+* git log
+
+* git remote add _URL_: 添加远程主机URL
+
+* git push : 
+  * git push origin master : 将本地的 `master` 分支推送到 `origin` 主机的 `master` 分支
+  * git push -u origin master : 同上，同时将 `origin` 作为默认主机，后续就可以不加任何参数使用 `git push` 命令了
+
+### Git 文件删除
+
+* 方法1：
+  * 手动删除工作区目标文件，通过 git status 查看工作区文件状态
+  * git add . : 删除缓存区目标文件，通过 git status查看缓存区文件状态
+  * git commit -m 'hehe' : 删除版本库中的文件
+  * git push : 远程更新
+
+* 方法2：
+  * git rm xxx.txt : 同时删除工作区和缓存区文件
+  * 补充：git rm xxx.txt --cache 可删除不小心提交到缓存区的文件，而相应的工作区的文件保留
+  * git status : 确认目标文件状态
+
+
+### Git 分支
+
+
+
+
+### 学习资源
+
+* [资源_1](http://www.runoob.com/git/git-basic-operations.html)
+* [资源_2](https://git-scm.com/docs)
+* [资源_3](http://www.runoob.com/manual/github-git-cheat-sheet.pdf)
