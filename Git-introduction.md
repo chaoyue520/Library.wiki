@@ -60,6 +60,8 @@
   * git push origin master : 将本地的 `master` 分支推送到 `origin` 主机的 `master` 分支
   * git push -u origin master : 同上，同时将 `origin` 作为默认主机，后续就可以不加任何参数使用 `git push` 命令了
 
+> Q : 如果文件上传有误需要删除，该怎么操作呢？
+
 ### Git 文件删除
 
 * 方法1：
@@ -73,7 +75,8 @@
   * 补充：git rm xxx.txt --cache 可删除不小心提交到缓存区的文件，而相应的工作区的文件保留
   * git status : 确认目标文件状态
 
-> 
+> Q : 如果有大量文件即不打算删除，又不打算上传到版本库，该怎么操作呢？
+
 ### Git 忽略文件
 
 * 在项目文件夹中建立一个./gitignore文件 : touch ./gitignore
