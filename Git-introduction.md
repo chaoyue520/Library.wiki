@@ -1,6 +1,6 @@
-### [Install](https://git-scm.com/)
+### Install
 
-* Windows：下载并安装 git bash 软件包，实现命令行操作。git --version
+* Windows：[下载](https://git-scm.com/)并安装 git bash 软件包，实现命令行操作。git --version
 * Mac：自带 terminal 终端
 
 >  Q : Git安装完之后，并不会对电脑里的文件夹进行版本控制，那么怎么才能实现Git对某个文件夹进行版本控制呢？
@@ -88,7 +88,7 @@
 
 ### Git help文档
 
-* git help add  : 自动跳转到[add](file:///C:/Program%20Files/Git/mingw64/share/doc/git-doc/git-add.html)命令描述的文档
+* git help add  : 自动跳转到 add 命令描述的文档
 * git help help : 查看help命令的使用方法
 
 
