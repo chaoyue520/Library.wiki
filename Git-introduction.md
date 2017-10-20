@@ -73,13 +73,26 @@
   * 补充：git rm xxx.txt --cache 可删除不小心提交到缓存区的文件，而相应的工作区的文件保留
   * git status : 确认目标文件状态
 
+> 
+### Git 忽略文件
 
-### Git 分支
+* 在项目文件夹中建立一个./gitignore文件 : touch ./gitignore
+
+* 编辑 ./gitignore ，如忽略所有以md结尾的文件，即以 md 结尾的文件并不会被添加到缓存区
+
+      *md 
+      ./gitignore
+
+* 验证 : 通过 git status 查看目标文件是否被纳入版本控制
 
 
+### Git help文档
+
+* git help add  : 自动跳转到[add](file:///C:/Program%20Files/Git/mingw64/share/doc/git-doc/git-add.html)命令描述的文档
+* git help help : 查看help命令的使用方法
 
 
-### 学习资源
+### 其他学习资源
 
 * [资源_1](http://www.runoob.com/git/git-basic-operations.html)
 * [资源_2](https://git-scm.com/docs)
