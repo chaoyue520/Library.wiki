@@ -41,7 +41,13 @@ Shell 流程控制语句包括 `if` `for` `while` `do`。其中，while、do-whi
 
 #### 3.1 循环语句 for
       
+      1. 批量生成空白文件
       #!/bin/bash
+
+      for name in {1..10}.txt
+      do
+          touch $name
+      done
 
 
 #### 3.2 循环语句 for
