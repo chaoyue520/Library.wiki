@@ -30,6 +30,7 @@
     * [cat](https://github.com/chaoyue520/Library/wiki/Linux-cat)
     * [xargs](https://github.com/chaoyue520/wenchao/wiki/Linux-xargs)
     * [tr](https://github.com/chaoyue520/wenchao/wiki/Linux-tr)
+    * [uniq](https://github.com/chaoyue520/Library/wiki/Linux-uniq)
     * [alias](https://github.com/chaoyue520/Library/wiki/Linux-alias)
     * [vim](https://github.com/chaoyue520/Library/wiki/Linux-vim)
       * [motion](https://github.com/chaoyue520/Library/wiki/Linux-vim-motion)
