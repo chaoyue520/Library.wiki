@@ -27,6 +27,7 @@
     * [grep](https://github.com/chaoyue520/wenchao/wiki/Linux-grep)
     * [cut](https://github.com/chaoyue520/wenchao/wiki/Linux-cut)
     * [find](https://github.com/chaoyue520/wenchao/wiki/Linux-find)
+    * [cat](https://github.com/chaoyue520/Library/wiki/Linux-cat)
     * [xargs](https://github.com/chaoyue520/wenchao/wiki/Linux-xargs)
     * [tr](https://github.com/chaoyue520/wenchao/wiki/Linux-tr)
     * [alias](https://github.com/chaoyue520/Library/wiki/Linux-alias)
