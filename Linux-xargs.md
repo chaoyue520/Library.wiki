@@ -10,3 +10,10 @@ Linux `xargs` 可以去一个命令的输出作为另一个命令的参数
 
       $ cat v1_test.txt | xargs    
       name ; sex ; age Aim ; F ; 10 Ane ; M ; 28 Bob ; F ; 29 Jone ; F ;36 Poly ; M ; 32 Jim ; F ; 32
+
+* 用界定符来分隔参数，`-d`
+
+      $ echo "splitXsplitXsplitXsplit" | xargs -d X
+      split split split split
+
+
