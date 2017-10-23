@@ -42,6 +42,7 @@
     * [awk](https://github.com/chaoyue520/Library/wiki/Shell-awk)
     * [sed](https://github.com/chaoyue520/Library/wiki/Linux-sed)
     * [echo](https://github.com/chaoyue520/Library/wiki/Shell-echo)
+    * [算术比较](https://github.com/chaoyue520/Library/wiki/Shell-%E7%AE%97%E6%9C%AF%E6%AF%94%E8%BE%83)
 
   * [git](https://github.com/chaoyue520/Library/wiki/Git-introduction)
     * [常用命令](https://github.com/chaoyue520/Library/wiki/Git-%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4)
