@@ -74,6 +74,9 @@
   * git rm xxx.txt : 同时删除工作区和缓存区文件
   * 补充：git rm xxx.txt --cache 可删除不小心提交到缓存区的文件，而相应的工作区的文件保留
   * git status : 确认目标文件状态
+  * git commit -m 'delete file' : 同步删除操作到远程分支
+  * git push : 提交分支
+
 
 > Q : 如果有大量文件即不打算删除，又不打算上传到版本库，该怎么操作呢？
 
