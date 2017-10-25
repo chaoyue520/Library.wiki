@@ -54,7 +54,7 @@
 
 * git log : 查看提交的信息，包括提交人，提交时间信息
 
-* git remote add _URL_: 添加远程主机URL
+* git remote add origin _URL_: 添加远程主机URL
 
 * git push : 
   * git push origin master : 将本地的 `master` 分支推送到 `origin` 主机的 `master` 分支
