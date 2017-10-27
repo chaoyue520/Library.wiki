@@ -16,11 +16,11 @@ FAQ
 * 首先查看差异
       
       git fetch origin master
-      git diff origin/master
+      git diff origin/master   --fetch之后查看不同之处，然后考虑是否merge在一起
 
 * 合并远程分支到本地
 
-      git merge origin/master
+      git merge origin/master 
       git commit -am 'xxx'
 
       git pull 相当于 git fetch + git merge  (安全期间，用git fetch比较妥当)
