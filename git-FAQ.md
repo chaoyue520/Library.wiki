@@ -9,3 +9,7 @@ FAQ
 
 * git checkout --detach master
 * git checkout master
+
+> 撤销操作
+
+* git checkout -- file_name
