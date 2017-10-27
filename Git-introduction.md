@@ -117,7 +117,9 @@
 * git merge origin/master 
 * git push -u origin master
 
-***
+*** 备注3：协作
+
+* git pull _URL_ master : 
 
 ### 其他学习资源
 
