@@ -13,3 +13,4 @@ FAQ
 > 撤销操作
 
 * git checkout -- file_name
+* git checkout -- . 取消全部的操作，恢复到修改前状态
