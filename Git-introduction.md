@@ -29,16 +29,18 @@
   * modified: 表示工作区修改了某个文件还没有添加到缓存区
   * staged: 表示工作区修改的文件添加到了缓存区还没有提交到版本库
 
-* Git的3层结构
+* Git的3+1层结构
   
-  * working directory：工作区
+  * working directory：工作区（隶属本地）
     * git add : 通过 git add 命令将本地文件添加到暂存区
     * git status：判断工作区是否还有文件未被提交
-  * staging index：暂存区 
+  * staging index：暂存区（隶属本地）
     * git commit -m 命令将暂存区文件一次性添加到版本库
     * git log：查看每次提交的明细
-  * repository：版本库 
+  * repository：版本库（隶属本地） 
     * git remote add origin _URL_
+
+  * 远程仓库
     * git push -u origin master
 
 ### Git 文件提交
@@ -66,7 +68,7 @@
 
 * 方法1：
   * 手动删除工作区目标文件，通过 git status 查看工作区文件状态
-  * git add . : 删除缓存区目标文件，通过 git status查看缓存区文件状态
+  * git status : 查看缓存区文件状态
   * git commit -m 'hehe' : 删除版本库中的文件
   * git push : 远程更新
 
@@ -99,9 +101,28 @@
 
 ### Git help文档
 
-* git help add  : 自动跳转到 add 命令描述的文档
+* git help add : 自动跳转到 add 命令描述的文档
 * git help help : 查看help命令的使用方法
 
+***
+
+#### 备注1 : 当工作区的文件被修改后(考虑是撤销还是重新提交)
+
+* git checkout -- file_name : 撤销修改，文件内容回复到修改前状态
+* git add file_name : 提交修改后的文件到缓存区
+
+#### 备注2 : 当远程文件被修改后(考虑是否合并)
+
+* git fetch origin master
+* git merge origin/master 
+* git push -u origin master
+
+
+#### 备注3 : 流程图
+
+![git](http://blog.csdn.net/xiaoputao0903/article/details/23912561)
+
+***
 
 ### 其他学习资源
 
