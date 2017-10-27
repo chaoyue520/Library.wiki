@@ -117,11 +117,6 @@
 * git merge origin/master 
 * git push -u origin master
 
-
-#### 备注3 : 流程图
-
-![git](http://blog.csdn.net/xiaoputao0903/article/details/23912561)
-
 ***
 
 ### 其他学习资源
