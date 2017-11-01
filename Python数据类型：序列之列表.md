@@ -75,3 +75,11 @@
       >>> a.extend(b[0:2])
       >>> a
       [1,2,3,4,5,6]
+
+***
+
+###举个栗子
+
+* 列表求并交差
+
+      c=[x for x in a_list if x not in b_list]   --存在于a_list中，且不存在于b_list中的元素
