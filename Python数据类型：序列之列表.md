@@ -80,6 +80,18 @@
 
 ###举个栗子
 
-* 列表求并交差
+* 列表求并交差；注意跟直接求列表的差有区别
 
       c=[x for x in a_list if x not in b_list]   --存在于a_list中，且不存在于b_list中的元素
+
+* 并
+
+       list(set(a).intersection(set(b)))
+
+* 差
+
+       list(set(a).difference(set(b)))
+
+* 交
+
+       list(set(a).union(set(b)))
