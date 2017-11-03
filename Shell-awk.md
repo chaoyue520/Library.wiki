@@ -101,3 +101,7 @@ Shell `awk` 是一个数字处理工具，相比于 `sed` 常常作用于一整�
 * 打印从M行到N行的所有文本
 
       seq 100 | awk 'NR==10,NR==20'    --打印第10行到第20行文本，包含起点和终点，共计11条记录
+
+* 行列转置
+
+      awk '{for(i=1;i<=NF;i++){a[FNR,i]=$i}}END{for(i=1;i<=NF;i++){for(j=1;j<=FNR;j++){printf a[j,i]" "}print ""}}'
